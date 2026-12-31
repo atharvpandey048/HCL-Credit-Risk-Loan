@@ -324,7 +324,7 @@ st.markdown(
     <section class="hero">
       <div class="eyebrow">Clear signals. Better decisions.</div>
       <h1>See risk before the <span class="gradient-text">loan happens.</span></h1>
-      <p class="hero-copy">CreditScope turns applicant details into a clear default-risk score and an actionable review recommendation.</p>
+      <p class="hero-copy">CreditScope turns applicant details into a default-risk score and an actionable review recommendation.</p>
     </section>
     """,
     unsafe_allow_html=True,
@@ -334,16 +334,16 @@ st.markdown(
     """
     <div class="feature-grid">
       <div class="feature-card"><div class="feature-icon">◎</div><div><strong>1 smart score</strong><span>one combined view of application risk</span></div></div>
-      <div class="feature-card"><div class="feature-icon">≡</div><div><strong>2 model insights</strong><span>default probability and 0–100 risk score</span></div></div>
-      <div class="feature-card"><div class="feature-icon">✓</div><div><strong>0 guesswork</strong><span>transparent threshold-based guidance</span></div></div>
+      <div class="feature-card"><div class="feature-icon">≡</div><div><strong>2 model insights</strong><span>default model score and 0–100 risk score</span></div></div>
+      <div class="feature-card"><div class="feature-icon">✓</div><div><strong>Student demo</strong><span>limited accuracy, for learning only</span></div></div>
     </div>
     """,
     unsafe_allow_html=True,
 )
 
 st.markdown(
-    '<div class="demo-warning"><b>Student demo:</b> model accuracy is limited '
-    "(ROC-AUC ~0.63, R² ~0.07). Not for real lending decisions.</div>",
+    '<div class="demo-warning"><b>Student demo.</b> Model accuracy is limited '
+    "(ROC-AUC 0.63, R² 0.07). Not for real lending decisions.</div>",
     unsafe_allow_html=True,
 )
 
